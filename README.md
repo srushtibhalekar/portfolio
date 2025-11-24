@@ -1,5 +1,7 @@
 # 🌐 Srushti Bhalekar — Personal Portfolio Website
 
+(https://bhalekarsrushtiportfolio.netlify.app/)
+
 Welcome to my personal portfolio!  
 This website showcases my skills, projects, education, experience, certifications, and contact details.
 
